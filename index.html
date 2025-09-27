@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Love Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <div class="love-container">
+            <h1>💘 Love Calculator</h1>
+
+            <div class="first-box">
+                <label for="first-name">YOUR NAME</label>
+                <div class="input-box1">
+                    <input type="text" id="first-name" placeholder="Enter your name" required/>
+                </div>
+
+                <div class="gender-box1">
+                    <div class="male-box">
+                       <button class="male-btn checked" id="male-btn1">
+                            <div class="check-male" id="check-male"></div>
+                        </button>
+
+                        <span class="male">Male</span>
+                    </div>
+
+                    <div class="female-box">
+                        <button class="female-btn" id="female-btn1">
+                            <div class="check-female"></div>
+                        </button>
+                        <span class="female">Female</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="seprator-box">
+                <div class="seprator">
+                    <span class="line"></span>
+                    <div class="heart-icon"><i class="fa-solid fa-heart"></i></div>
+                    <span class="line"></span>
+                </div>
+            </div>
+
+            <div class="second-box">
+                <label for="second-name">PARTNER'S NAME</label>
+                <div class="input-box2">
+                    <input type="text" id="second-name" placeholder="Enter your partner's name" required/>
+                </div>
+                
+                <div class="gender-box2">
+                    <div class="male-box">
+                       <button class="male-btn" id="male-btn2">
+                            <div class="check-male" id="check-male"></div>
+                        </button>
+                        <span class="male">Male</span>
+                    </div>
+
+                    <div class="female-box">
+                        <button class="female-btn checked" id="female-btn2">
+                            <div class="check-female"></div>
+                        </button>
+                        <span class="female">Female</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="message-box">
+                <p class="percentage" id="percentage"></p>
+                <p class="message" id="message"></p>
+            </div>
+
+            <div class="button-box">
+                <button type="submit" class="calculate-btn" id="calculate-btn" disabled>💘 Calculate love</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="myscript.js"></script>
+</body>
+</html>
